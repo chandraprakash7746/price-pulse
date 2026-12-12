@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Upload, X, FileSpreadsheet } from "lucide-react";
+import { Upload, X, FileSpreadsheet, CheckCircle2 } from "lucide-react";
 
 export default function CsvUploadModal({ isOpen, onClose, onSuccess }) {
   const [catFile, setCatFile] = useState(null);
@@ -38,62 +38,63 @@ export default function CsvUploadModal({ isOpen, onClose, onSuccess }) {
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4 backdrop-blur-xs">
-      <div className="w-full max-w-md rounded-2xl bg-white p-6 shadow-2xl border border-slate-200">
-        <div className="flex items-center justify-between border-b border-slate-100 pb-3">
-          <div className="flex items-center gap-2">
-            <FileSpreadsheet className="h-5 w-5 text-indigo-600" />
-            <h3 className="text-base font-bold text-slate-900">Upload Store Excel / CSV Files</h3>
+    <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/50 p-4 backdrop-blur-[2px]">
+      <div className="w-full max-w-lg rounded-2xl border border-slate-200 bg-white p-6 shadow-2xl">
+        <div className="flex items-center justify-between border-b border-slate-100 pb-4">
+          <div className="flex items-center gap-2.5">
+            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-indigo-50 text-indigo-600">
+              <FileSpreadsheet className="h-5 w-5" />
+            </div>
+            <div>
+              <h3 className="text-base font-bold text-slate-900">Import Store Data</h3>
+              <p className="text-xs text-slate-500">Supports Microsoft Excel (.xlsx) & CSV formats</p>
+            </div>
           </div>
-          <button onClick={onClose} className="rounded-lg p-1 text-slate-400 hover:bg-slate-100 cursor-pointer">
+          <button onClick={onClose} className="rounded-lg p-1.5 text-slate-400 hover:bg-slate-100 cursor-pointer">
             <X className="h-5 w-5" />
           </button>
         </div>
 
-        <form onSubmit={handleSubmit} className="mt-4 space-y-3.5 text-sm">
-          <div>
-            <label className="block font-medium text-slate-700 mb-1">1. Product Catalogue (.xlsx / .csv)</label>
-            <input
-              type="file"
-              accept=".csv, .xlsx, .xls"
-              onChange={(e) => setCatFile(e.target.files[0])}
-              className="w-full rounded-lg border border-slate-300 p-1.5 text-xs"
-            />
-          </div>
-          <div>
-            <label className="block font-medium text-slate-700 mb-1">2. Sales History (.xlsx / .csv)</label>
-            <input
-              type="file"
-              accept=".csv, .xlsx, .xls"
-              onChange={(e) => setSalesFile(e.target.files[0])}
-              className="w-full rounded-lg border border-slate-300 p-1.5 text-xs"
-            />
-          </div>
-          <div>
-            <label className="block font-medium text-slate-700 mb-1">3. Competitor Listings (.xlsx / .csv)</label>
-            <input
-              type="file"
-              accept=".csv, .xlsx, .xls"
-              onChange={(e) => setCompFile(e.target.files[0])}
-              className="w-full rounded-lg border border-slate-300 p-1.5 text-xs"
-            />
-          </div>
+        <form onSubmit={handleSubmit} className="mt-5 space-y-4 text-sm">
+          {[
+            { label: "1. Product Catalogue", hint: "Cost, selling price, pack size & min margin", file: catFile, setter: setCatFile },
+            { label: "2. Sales History", hint: "3-month monthly units sold & revenue", file: salesFile, setter: setSalesFile },
+            { label: "3. Competitor Listings", hint: "Competitor pack sizes, prices & source dates", file: compFile, setter: setCompFile },
+          ].map((item, i) => (
+            <div key={i} className="rounded-xl border border-slate-200 bg-slate-50/70 p-3.5">
+              <div className="flex items-center justify-between mb-1.5">
+                <label className="text-xs font-bold text-slate-800">{item.label}</label>
+                {item.file && (
+                  <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-600">
+                    <CheckCircle2 className="h-3.5 w-3.5" /> {item.file.name}
+                  </span>
+                )}
+              </div>
+              <p className="text-[11px] text-slate-500 mb-2">{item.hint}</p>
+              <input
+                type="file"
+                accept=".csv, .xlsx, .xls"
+                onChange={(e) => item.setter(e.target.files[0])}
+                className="w-full rounded-lg border border-slate-300 bg-white p-1.5 text-xs text-slate-600 file:mr-3 file:rounded-md file:border-0 file:bg-indigo-50 file:px-2.5 file:py-1 file:text-xs file:font-semibold file:text-indigo-700 hover:file:bg-indigo-100"
+              />
+            </div>
+          ))}
 
-          <div className="mt-5 flex justify-end gap-2 pt-3 border-t border-slate-100">
+          <div className="mt-6 flex justify-end gap-2.5 border-t border-slate-100 pt-4">
             <button
               type="button"
               onClick={onClose}
-              className="rounded-lg border border-slate-300 px-3.5 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer"
+              className="rounded-xl border border-slate-300 px-4 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer"
             >
               Cancel
             </button>
             <button
               type="submit"
               disabled={uploading}
-              className="inline-flex items-center gap-1.5 rounded-lg bg-indigo-600 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-700 disabled:opacity-50 cursor-pointer"
+              className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-5 py-2 text-xs font-semibold text-white shadow-xs hover:bg-indigo-700 disabled:opacity-50 cursor-pointer"
             >
               <Upload className="h-3.5 w-3.5" />
-              {uploading ? "Analyzing..." : "Upload & Analyze"}
+              {uploading ? "Running Pricing Engine..." : "Import & Analyze"}
             </button>
           </div>
         </form>
