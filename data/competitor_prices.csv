@@ -1,0 +1,121 @@
+matched_product_id,competitor_name,competitor_product_name,pack_size_value,pack_size_unit,listed_price,source_url,fetched_at
+GL-001,NatureBasket Online,Wildflower Raw Honey 500g - 250g,250.0,g,130.46,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-001,OrganicIndia Direct,Wildflower Raw Honey 500g - 500g,500.0,g,255.12,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-001,FarmFresh D2C,Wildflower Raw Honey 500g - 1000g,1000.0,g,564.01,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-002,NatureBasket Online,Himalayan Pink Salt 1kg - 500g,500.0,g,45.6,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-002,OrganicIndia Direct,Himalayan Pink Salt 1kg - 1000g,1000.0,g,94.26,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-002,FarmFresh D2C,Himalayan Pink Salt 1kg - 2000g,2000.0,g,183.44,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-003,NatureBasket Online,Organic Almonds California 500g - 250g,250.0,g,225.64,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-003,OrganicIndia Direct,Organic Almonds California 500g - 500g,500.0,g,426.55,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-003,FarmFresh D2C,Organic Almonds California 500g - 1000g,1000.0,g,917.04,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-004,NatureBasket Online,A2 Gir Cow Desi Ghee 500ml - 250ml,250.0,ml,345.46,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-004,OrganicIndia Direct,A2 Gir Cow Desi Ghee 500ml - 500ml,500.0,ml,660.79,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-004,FarmFresh D2C,A2 Gir Cow Desi Ghee 500ml - 1000ml,1000.0,ml,1265.88,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-005,NatureBasket Online,Cold Pressed Coconut Oil 1L - 500ml,500.0,ml,169.45,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-005,OrganicIndia Direct,Cold Pressed Coconut Oil 1L - 1000ml,1000.0,ml,330.72,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-005,FarmFresh D2C,Cold Pressed Coconut Oil 1L - 2000ml,2000.0,ml,722.42,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-006,NatureBasket Online,Organic Quinoa White 500g - 250g,250.0,g,99.49,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-006,OrganicIndia Direct,Organic Quinoa White 500g - 500g,500.0,g,198.91,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-006,FarmFresh D2C,Organic Quinoa White 500g - 1000g,1000.0,g,384.21,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-007,NatureBasket Online,Chia Seeds Raw 250g - 125g,125.0,g,61.17,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-007,OrganicIndia Direct,Chia Seeds Raw 250g - 250g,250.0,g,117.17,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-007,FarmFresh D2C,Chia Seeds Raw 250g - 500g,500.0,g,241.24,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-008,NatureBasket Online,Organic Jaggery Powder 1kg - 500g,500.0,g,55.35,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-008,OrganicIndia Direct,Organic Jaggery Powder 1kg - 1000g,1000.0,g,108.61,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-008,FarmFresh D2C,Organic Jaggery Powder 1kg - 2000g,2000.0,g,203.87,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-009,NatureBasket Online,Turmeric Powder Lakadong Pack #1 - 125g,125.0,g,65.4,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-009,OrganicIndia Direct,Turmeric Powder Lakadong Pack #1 - 250g,250.0,g,136.09,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-009,FarmFresh D2C,Turmeric Powder Lakadong Pack #1 - 500g,500.0,g,256.35,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-010,NatureBasket Online,Flax Seeds Roasted Pack #1 - 125g,125.0,g,45.22,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-010,OrganicIndia Direct,Flax Seeds Roasted Pack #1 - 250g,250.0,g,91.34,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-010,FarmFresh D2C,Flax Seeds Roasted Pack #1 - 500g,500.0,g,186.1,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-011,NatureBasket Online,Brown Basmati Rice Pack #1 - 500g,500.0,g,77.8,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-011,OrganicIndia Direct,Brown Basmati Rice Pack #1 - 1000g,1000.0,g,148.04,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-011,FarmFresh D2C,Brown Basmati Rice Pack #1 - 2000g,2000.0,g,315.94,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-012,NatureBasket Online,Green Tea Loose Leaf Pack #1 - 50g,50.0,g,92.19,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-012,OrganicIndia Direct,Green Tea Loose Leaf Pack #1 - 100g,100.0,g,167.97,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-012,FarmFresh D2C,Green Tea Loose Leaf Pack #1 - 200g,200.0,g,351.16,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-013,NatureBasket Online,Apple Cider Vinegar Pack #1 - 250ml,250.0,ml,106.34,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-013,OrganicIndia Direct,Apple Cider Vinegar Pack #1 - 500ml,500.0,ml,221.7,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-013,FarmFresh D2C,Apple Cider Vinegar Pack #1 - 1000ml,1000.0,ml,441.62,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-014,NatureBasket Online,Peanut Butter Unsweetened Pack #1 - 175g,175.0,g,85.03,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-014,OrganicIndia Direct,Peanut Butter Unsweetened Pack #1 - 350g,350.0,g,168.76,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-014,FarmFresh D2C,Peanut Butter Unsweetened Pack #1 - 700g,700.0,g,338.43,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-015,NatureBasket Online,Rolled Oats Gluten Free Pack #1 - 250g,250.0,g,61.74,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-015,OrganicIndia Direct,Rolled Oats Gluten Free Pack #1 - 500g,500.0,g,127.58,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-015,FarmFresh D2C,Rolled Oats Gluten Free Pack #1 - 1000g,1000.0,g,246.2,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-016,NatureBasket Online,Cashew Nuts Whole W320 Pack #1 - 125g,125.0,g,151.95,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-016,OrganicIndia Direct,Cashew Nuts Whole W320 Pack #1 - 250g,250.0,g,288.31,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-016,FarmFresh D2C,Cashew Nuts Whole W320 Pack #1 - 500g,500.0,g,562.45,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-017,NatureBasket Online,Turmeric Powder Lakadong Pack #2 - 125g,125.0,g,63.97,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-017,OrganicIndia Direct,Turmeric Powder Lakadong Pack #2 - 250g,250.0,g,127.24,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-017,FarmFresh D2C,Turmeric Powder Lakadong Pack #2 - 500g,500.0,g,271.75,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-018,NatureBasket Online,Flax Seeds Roasted Pack #2 - 125g,125.0,g,44.47,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-018,OrganicIndia Direct,Flax Seeds Roasted Pack #2 - 250g,250.0,g,82.8,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-018,FarmFresh D2C,Flax Seeds Roasted Pack #2 - 500g,500.0,g,180.39,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-019,NatureBasket Online,Brown Basmati Rice Pack #2 - 500g,500.0,g,73.4,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-019,OrganicIndia Direct,Brown Basmati Rice Pack #2 - 1000g,1000.0,g,146.95,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-019,FarmFresh D2C,Brown Basmati Rice Pack #2 - 2000g,2000.0,g,292.57,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-020,NatureBasket Online,Green Tea Loose Leaf Pack #2 - 50g,50.0,g,85.72,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-020,OrganicIndia Direct,Green Tea Loose Leaf Pack #2 - 100g,100.0,g,175.3,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-020,FarmFresh D2C,Green Tea Loose Leaf Pack #2 - 200g,200.0,g,340.7,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-021,NatureBasket Online,Apple Cider Vinegar Pack #2 - 250ml,250.0,ml,104.82,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-021,OrganicIndia Direct,Apple Cider Vinegar Pack #2 - 500ml,500.0,ml,210.99,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-021,FarmFresh D2C,Apple Cider Vinegar Pack #2 - 1000ml,1000.0,ml,431.26,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-022,NatureBasket Online,Peanut Butter Unsweetened Pack #2 - 175g,175.0,g,86.29,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-022,OrganicIndia Direct,Peanut Butter Unsweetened Pack #2 - 350g,350.0,g,166.51,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-022,FarmFresh D2C,Peanut Butter Unsweetened Pack #2 - 700g,700.0,g,319.82,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-023,NatureBasket Online,Rolled Oats Gluten Free Pack #2 - 250g,250.0,g,62.3,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-023,OrganicIndia Direct,Rolled Oats Gluten Free Pack #2 - 500g,500.0,g,123.61,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-023,FarmFresh D2C,Rolled Oats Gluten Free Pack #2 - 1000g,1000.0,g,237.83,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-024,NatureBasket Online,Cashew Nuts Whole W320 Pack #2 - 125g,125.0,g,147.77,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-024,OrganicIndia Direct,Cashew Nuts Whole W320 Pack #2 - 250g,250.0,g,284.93,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-024,FarmFresh D2C,Cashew Nuts Whole W320 Pack #2 - 500g,500.0,g,573.81,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-025,NatureBasket Online,Turmeric Powder Lakadong Pack #3 - 125g,125.0,g,70.45,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-025,OrganicIndia Direct,Turmeric Powder Lakadong Pack #3 - 250g,250.0,g,127.78,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-025,FarmFresh D2C,Turmeric Powder Lakadong Pack #3 - 500g,500.0,g,274.97,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-026,NatureBasket Online,Flax Seeds Roasted Pack #3 - 125g,125.0,g,44.77,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-026,OrganicIndia Direct,Flax Seeds Roasted Pack #3 - 250g,250.0,g,83.36,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-026,FarmFresh D2C,Flax Seeds Roasted Pack #3 - 500g,500.0,g,180.82,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-027,NatureBasket Online,Brown Basmati Rice Pack #3 - 500g,500.0,g,80.3,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-027,OrganicIndia Direct,Brown Basmati Rice Pack #3 - 1000g,1000.0,g,147.73,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-027,FarmFresh D2C,Brown Basmati Rice Pack #3 - 2000g,2000.0,g,298.53,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-028,NatureBasket Online,Green Tea Loose Leaf Pack #3 - 50g,50.0,g,87.88,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-028,OrganicIndia Direct,Green Tea Loose Leaf Pack #3 - 100g,100.0,g,167.44,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-028,FarmFresh D2C,Green Tea Loose Leaf Pack #3 - 200g,200.0,g,336.71,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-029,NatureBasket Online,Apple Cider Vinegar Pack #3 - 250ml,250.0,ml,104.53,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-029,OrganicIndia Direct,Apple Cider Vinegar Pack #3 - 500ml,500.0,ml,219.44,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-029,FarmFresh D2C,Apple Cider Vinegar Pack #3 - 1000ml,1000.0,ml,398.6,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-030,NatureBasket Online,Peanut Butter Unsweetened Pack #3 - 175g,175.0,g,85.55,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-030,OrganicIndia Direct,Peanut Butter Unsweetened Pack #3 - 350g,350.0,g,172.05,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-030,FarmFresh D2C,Peanut Butter Unsweetened Pack #3 - 700g,700.0,g,314.08,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-031,NatureBasket Online,Rolled Oats Gluten Free Pack #3 - 250g,250.0,g,63.64,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-031,OrganicIndia Direct,Rolled Oats Gluten Free Pack #3 - 500g,500.0,g,125.61,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-031,FarmFresh D2C,Rolled Oats Gluten Free Pack #3 - 1000g,1000.0,g,235.44,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-032,NatureBasket Online,Cashew Nuts Whole W320 Pack #3 - 125g,125.0,g,137.92,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-032,OrganicIndia Direct,Cashew Nuts Whole W320 Pack #3 - 250g,250.0,g,298.82,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-032,FarmFresh D2C,Cashew Nuts Whole W320 Pack #3 - 500g,500.0,g,561.65,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-033,NatureBasket Online,Turmeric Powder Lakadong Pack #4 - 125g,125.0,g,66.74,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-033,OrganicIndia Direct,Turmeric Powder Lakadong Pack #4 - 250g,250.0,g,134.7,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-033,FarmFresh D2C,Turmeric Powder Lakadong Pack #4 - 500g,500.0,g,281.81,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-034,NatureBasket Online,Flax Seeds Roasted Pack #4 - 125g,125.0,g,46.12,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-034,OrganicIndia Direct,Flax Seeds Roasted Pack #4 - 250g,250.0,g,84.46,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-034,FarmFresh D2C,Flax Seeds Roasted Pack #4 - 500g,500.0,g,165.49,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-035,NatureBasket Online,Brown Basmati Rice Pack #4 - 500g,500.0,g,76.48,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-035,OrganicIndia Direct,Brown Basmati Rice Pack #4 - 1000g,1000.0,g,162.93,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-035,FarmFresh D2C,Brown Basmati Rice Pack #4 - 2000g,2000.0,g,320.61,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-036,NatureBasket Online,Green Tea Loose Leaf Pack #4 - 50g,50.0,g,85.25,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-036,OrganicIndia Direct,Green Tea Loose Leaf Pack #4 - 100g,100.0,g,179.13,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-036,FarmFresh D2C,Green Tea Loose Leaf Pack #4 - 200g,200.0,g,359.68,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-037,NatureBasket Online,Apple Cider Vinegar Pack #4 - 250ml,250.0,ml,108.57,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-037,OrganicIndia Direct,Apple Cider Vinegar Pack #4 - 500ml,500.0,ml,214.08,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-037,FarmFresh D2C,Apple Cider Vinegar Pack #4 - 1000ml,1000.0,ml,419.33,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-038,NatureBasket Online,Peanut Butter Unsweetened Pack #4 - 175g,175.0,g,79.43,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-038,OrganicIndia Direct,Peanut Butter Unsweetened Pack #4 - 350g,350.0,g,159.41,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-038,FarmFresh D2C,Peanut Butter Unsweetened Pack #4 - 700g,700.0,g,312.52,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-039,NatureBasket Online,Rolled Oats Gluten Free Pack #4 - 250g,250.0,g,64.27,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-039,OrganicIndia Direct,Rolled Oats Gluten Free Pack #4 - 500g,500.0,g,118.41,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-039,FarmFresh D2C,Rolled Oats Gluten Free Pack #4 - 1000g,1000.0,g,244.41,https://open-market-feed.example.org/farmfresh,2026-12-11
+GL-040,NatureBasket Online,Cashew Nuts Whole W320 Pack #4 - 125g,125.0,g,137.17,https://open-market-feed.example.org/naturebasket,2026-12-11
+GL-040,OrganicIndia Direct,Cashew Nuts Whole W320 Pack #4 - 250g,250.0,g,289.19,https://open-market-feed.example.org/organicindia,2026-12-11
+GL-040,FarmFresh D2C,Cashew Nuts Whole W320 Pack #4 - 500g,500.0,g,609.19,https://open-market-feed.example.org/farmfresh,2026-12-11

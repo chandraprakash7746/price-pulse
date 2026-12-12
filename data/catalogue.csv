@@ -1,0 +1,41 @@
+product_id,name,category,pack_size_value,pack_size_unit,cost_price,current_price,min_margin_pct,stock_qty
+GL-001,Wildflower Raw Honey 500g,Sweeteners,500,g,190,340,18,45
+GL-002,Himalayan Pink Salt 1kg,Spices & Salt,1000,g,45,110,20,120
+GL-003,Organic Almonds California 500g,Dry Fruits,500,g,360,560,15,30
+GL-004,A2 Gir Cow Desi Ghee 500ml,Oils & Ghee,500,ml,520,820,15,22
+GL-005,Cold Pressed Coconut Oil 1L,Oils & Ghee,1000,ml,240,275,15,65
+GL-006,Organic Quinoa White 500g,Grains,500,g,130,152,15,80
+GL-007,Chia Seeds Raw 250g,Seeds,250,g,85,98,15,110
+GL-008,Organic Jaggery Powder 1kg,Sweeteners,1000,g,72,84,15,95
+GL-009,Turmeric Powder Lakadong Pack #1 (250g),Spices & Salt,250,g,95,135,15,82
+GL-010,Flax Seeds Roasted Pack #1 (250g),Seeds,250,g,60,88,15,42
+GL-011,Brown Basmati Rice Pack #1 (1000g),Grains,1000,g,110,155,15,75
+GL-012,Green Tea Loose Leaf Pack #1 (100g),Beverages,100,g,120,175,15,70
+GL-013,Apple Cider Vinegar Pack #1 (500ml),Beverages,500,ml,140,210,15,76
+GL-014,Peanut Butter Unsweetened Pack #1 (350g),Spreads,350,g,115,165,15,21
+GL-015,Rolled Oats Gluten Free Pack #1 (500g),Grains,500,g,85,125,15,107
+GL-016,Cashew Nuts Whole W320 Pack #1 (250g),Dry Fruits,250,g,210,290,15,106
+GL-017,Turmeric Powder Lakadong Pack #2 (250g),Spices & Salt,250,g,95,135,15,108
+GL-018,Flax Seeds Roasted Pack #2 (250g),Seeds,250,g,60,88,15,137
+GL-019,Brown Basmati Rice Pack #2 (1000g),Grains,1000,g,110,155,15,40
+GL-020,Green Tea Loose Leaf Pack #2 (100g),Beverages,100,g,120,175,15,112
+GL-021,Apple Cider Vinegar Pack #2 (500ml),Beverages,500,ml,140,210,15,78
+GL-022,Peanut Butter Unsweetened Pack #2 (350g),Spreads,350,g,115,165,15,79
+GL-023,Rolled Oats Gluten Free Pack #2 (500g),Grains,500,g,85,125,15,113
+GL-024,Cashew Nuts Whole W320 Pack #2 (250g),Dry Fruits,250,g,210,290,15,88
+GL-025,Turmeric Powder Lakadong Pack #3 (250g),Spices & Salt,250,g,95,135,15,63
+GL-026,Flax Seeds Roasted Pack #3 (250g),Seeds,250,g,60,88,15,117
+GL-027,Brown Basmati Rice Pack #3 (1000g),Grains,1000,g,110,155,15,76
+GL-028,Green Tea Loose Leaf Pack #3 (100g),Beverages,100,g,120,175,15,34
+GL-029,Apple Cider Vinegar Pack #3 (500ml),Beverages,500,ml,140,210,15,122
+GL-030,Peanut Butter Unsweetened Pack #3 (350g),Spreads,350,g,115,165,15,100
+GL-031,Rolled Oats Gluten Free Pack #3 (500g),Grains,500,g,85,125,15,137
+GL-032,Cashew Nuts Whole W320 Pack #3 (250g),Dry Fruits,250,g,210,290,15,87
+GL-033,Turmeric Powder Lakadong Pack #4 (250g),Spices & Salt,250,g,95,135,15,122
+GL-034,Flax Seeds Roasted Pack #4 (250g),Seeds,250,g,60,88,15,150
+GL-035,Brown Basmati Rice Pack #4 (1000g),Grains,1000,g,110,155,15,48
+GL-036,Green Tea Loose Leaf Pack #4 (100g),Beverages,100,g,120,175,15,128
+GL-037,Apple Cider Vinegar Pack #4 (500ml),Beverages,500,ml,140,210,15,139
+GL-038,Peanut Butter Unsweetened Pack #4 (350g),Spreads,350,g,115,165,15,22
+GL-039,Rolled Oats Gluten Free Pack #4 (500g),Grains,500,g,85,125,15,88
+GL-040,Cashew Nuts Whole W320 Pack #4 (250g),Dry Fruits,250,g,210,290,15,131
