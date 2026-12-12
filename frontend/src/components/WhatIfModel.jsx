@@ -10,22 +10,18 @@ export default function WhatIfModal({ product, onClose, onApplyPrice }) {
   const guardrailFloor = Number((costPrice * (1 + minMarginPct / 100)).toFixed(2));
   const recommendedPrice = Number(product.recommended_price || currentPrice);
 
-  // Latest month units sold as baseline
   const salesList = product.sales_history || [];
   const baseUnits = salesList.length > 0 ? Number(salesList[salesList.length - 1].units_sold) : 50;
 
   const [simPrice, setSimPrice] = useState(recommendedPrice);
 
-  // Price elasticity simulation (Assumed elasticity = -1.2 for organic retail)
+  // Price elasticity simulation (Assumed category elasticity = -1.2)
   const elasticity = -1.2;
   const priceChangePct = ((simPrice - currentPrice) / currentPrice) * 100;
   const volumeChangePct = priceChangePct * elasticity;
   const projectedUnits = Math.max(1, Math.round(baseUnits * (1 + volumeChangePct / 100)));
 
-  const currentRevenue = currentPrice * baseUnits;
   const currentProfit = (currentPrice - costPrice) * baseUnits;
-
-  const projectedRevenue = simPrice * projectedUnits;
   const projectedProfit = (simPrice - costPrice) * projectedUnits;
   const projectedMarginPct = (((simPrice - costPrice) / simPrice) * 100).toFixed(1);
 
@@ -45,7 +41,7 @@ export default function WhatIfModal({ product, onClose, onApplyPrice }) {
               <span className="font-semibold text-slate-700">₹{guardrailFloor}</span>
             </p>
           </div>
-          <button onClick={onClose} className="rounded-lg p-1.5 text-slate-400 hover:bg-slate-100 hover:text-slate-600">
+          <button onClick={onClose} className="rounded-lg p-1.5 text-slate-400 hover:bg-slate-100 hover:text-slate-600 cursor-pointer">
             <X className="h-5 w-5" />
           </button>
         </div>
@@ -76,7 +72,7 @@ export default function WhatIfModal({ product, onClose, onApplyPrice }) {
             <span>Current: ₹{currentPrice}</span>
             <button
               onClick={() => setSimPrice(recommendedPrice)}
-              className="font-semibold text-indigo-600 hover:underline"
+              className="font-semibold text-indigo-600 hover:underline cursor-pointer"
             >
               Reset to AI Suggested (₹{recommendedPrice})
             </button>
@@ -122,19 +118,21 @@ export default function WhatIfModal({ product, onClose, onApplyPrice }) {
         <div className="mt-5 flex justify-end gap-2.5 border-t border-slate-100 pt-4">
           <button
             onClick={onClose}
-            className="rounded-lg border border-slate-300 px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50"
+            className="rounded-lg border border-slate-300 px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 cursor-pointer"
           >
             Cancel
           </button>
           <button
             disabled={violatesGuardrail}
             onClick={() => {
-              onApplyPrice(product.product_id, "ACCEPTED");
+              onApplyPrice(product.product_id, "ACCEPTED", simPrice);
               onClose();
             }}
-            className="rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-700 disabled:cursor-not-allowed disabled:bg-slate-300"
+            className="rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-700 disabled:cursor-not-allowed disabled:bg-slate-300 cursor-pointer"
           >
-            Accept AI Recommendation
+            {simPrice === recommendedPrice
+              ? `Accept AI Price (₹${simPrice})`
+              : `Apply Simulated Price (₹${simPrice})`}
           </button>
         </div>
       </div>

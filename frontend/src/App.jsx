@@ -15,7 +15,6 @@ import {
 import WhatIfModal from "./components/WhatIfModel";
 import CsvUploadModal from "./components/CsvUploadModal";
 
-
 const API_BASE = "http://127.0.0.1:8000/api";
 
 export default function App() {
@@ -51,12 +50,12 @@ export default function App() {
     }
   };
 
-  const handleAction = async (productId, action) => {
+  const handleAction = async (productId, action, customPrice = null) => {
     try {
       await fetch(`${API_BASE}/recommendations/${productId}/action`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ action }),
+        body: JSON.stringify({ action, custom_price: customPrice }),
       });
       await fetchDashboard();
     } catch (err) {
@@ -93,7 +92,7 @@ export default function App() {
               <h1 className="text-lg font-extrabold tracking-tight text-slate-900">
                 Price Pulse <span className="text-xs font-medium text-indigo-600">AI Pricing Advisor</span>
               </h1>
-              <p className="text-xs text-slate-500">Store: GreenLeaf Organics (40 SKUs)</p>
+              <p className="text-xs text-slate-500">Store: GreenLeaf Organics ({data.products.length} SKUs)</p>
             </div>
           </div>
 
@@ -103,7 +102,7 @@ export default function App() {
               className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer"
             >
               <Upload className="h-4 w-4 text-slate-600" />
-              Upload CSV
+              Upload Excel / CSV
             </button>
 
             <button
@@ -112,7 +111,7 @@ export default function App() {
               className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white shadow-xs hover:bg-indigo-700 disabled:opacity-60 cursor-pointer"
             >
               <RefreshCw className={`h-4 w-4 ${loading ? "animate-spin" : ""}`} />
-              {loading ? "Analyzing 40 Products..." : "Load GreenLeaf Demo Data"}
+              {loading ? "Analyzing Products..." : "Load GreenLeaf Demo Data"}
             </button>
           </div>
         </div>
@@ -319,7 +318,7 @@ export default function App() {
           <div className="mt-16 rounded-2xl border border-dashed border-slate-300 bg-white p-12 text-center">
             <h2 className="text-lg font-bold text-slate-900">No Store Data Loaded Yet</h2>
             <p className="mt-1 text-sm text-slate-500">
-              Click <strong>"Load GreenLeaf Demo Data"</strong> in the top right to analyze 40 products, 3 months of sales, and unit-matched competitor prices.
+              Click <strong>"Load GreenLeaf Demo Data"</strong> or <strong>"Upload Excel / CSV"</strong> in the top right to analyze your products.
             </p>
           </div>
         )}
@@ -332,7 +331,7 @@ export default function App() {
         onApplyPrice={handleAction}
       />
 
-      {/* Custom CSV Upload Modal */}
+      {/* Custom Excel / CSV Upload Modal */}
       <CsvUploadModal
         isOpen={showUpload}
         onClose={() => setShowUpload(false)}

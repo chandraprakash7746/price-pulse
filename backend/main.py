@@ -23,14 +23,22 @@ class ActionRequest(BaseModel):
     custom_price: float | None = None
 
 
+async def read_tabular_file(upload_file: UploadFile) -> pd.DataFrame:
+    """Reads both Excel (.xlsx/.xls) and CSV (.csv) files seamlessly."""
+    content = await upload_file.read()
+    filename = (upload_file.filename or "").lower()
+    if filename.endswith((".xlsx", ".xls")):
+        return pd.read_excel(io.BytesIO(content))
+    return pd.read_csv(io.BytesIO(content))
+
+
 def ingest_and_analyze(cat_df: pd.DataFrame, sales_df: pd.DataFrame, comp_df: pd.DataFrame):
     conn = get_db_connection()
     cur = conn.cursor()
     try:
-        # Purana data clean karke naya load karo
         cur.execute("TRUNCATE TABLE recommendations, competitor_prices, sales_history, products RESTART IDENTITY CASCADE;")
 
-        # 1. Products insert karo
+        # 1. Insert products
         for _, row in cat_df.iterrows():
             cur.execute(
                 """
@@ -38,24 +46,24 @@ def ingest_and_analyze(cat_df: pd.DataFrame, sales_df: pd.DataFrame, comp_df: pd
                 VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s)
                 """,
                 (
-                    row["product_id"], row["name"], row["category"],
-                    float(row["pack_size_value"]), row["pack_size_unit"],
+                    str(row["product_id"]).strip(), str(row["name"]).strip(), str(row["category"]).strip(),
+                    float(row["pack_size_value"]), str(row["pack_size_unit"]).strip(),
                     float(row["cost_price"]), float(row["current_price"]),
                     float(row.get("min_margin_pct", 15.0)), int(row["stock_qty"])
                 ),
             )
 
-        # 2. Sales history insert karo
+        # 2. Insert sales history
         for _, row in sales_df.iterrows():
             cur.execute(
                 """
                 INSERT INTO sales_history (product_id, month_label, units_sold, revenue)
                 VALUES (%s, %s, %s, %s)
                 """,
-                (row["product_id"], str(row["month_label"]), int(row["units_sold"]), float(row["revenue"])),
+                (str(row["product_id"]).strip(), str(row["month_label"]).strip(), int(row["units_sold"]), float(row["revenue"])),
             )
 
-        # 3. Competitor prices insert karo (with source & date)
+        # 3. Insert competitor prices
         for _, row in comp_df.iterrows():
             cur.execute(
                 """
@@ -63,13 +71,13 @@ def ingest_and_analyze(cat_df: pd.DataFrame, sales_df: pd.DataFrame, comp_df: pd
                 VALUES (%s, %s, %s, %s, %s, %s, %s, %s)
                 """,
                 (
-                    row["matched_product_id"], row["competitor_name"], row["competitor_product_name"],
-                    float(row["pack_size_value"]), row["pack_size_unit"],
-                    float(row["listed_price"]), row["source_url"], str(row["fetched_at"])
+                    str(row["matched_product_id"]).strip(), str(row["competitor_name"]).strip(), str(row["competitor_product_name"]).strip(),
+                    float(row["pack_size_value"]), str(row["pack_size_unit"]).strip(),
+                    float(row["listed_price"]), str(row["source_url"]).strip(), str(row["fetched_at"]).strip()
                 ),
             )
 
-        # 4. Har product ke liye recommendation run karo
+        # 4. Run pricing engine for each product
         cur.execute("SELECT * FROM products ORDER BY product_id;")
         products = cur.fetchall()
 
@@ -126,11 +134,11 @@ async def upload_custom_csv(
     sales: UploadFile = File(...),
     competitors: UploadFile = File(...)
 ):
-    cat_df = pd.read_csv(io.BytesIO(await catalogue.read()))
-    sales_df = pd.read_csv(io.BytesIO(await sales.read()))
-    comp_df = pd.read_csv(io.BytesIO(await competitors.read()))
+    cat_df = await read_tabular_file(catalogue)
+    sales_df = await read_tabular_file(sales)
+    comp_df = await read_tabular_file(competitors)
     ingest_and_analyze(cat_df, sales_df, comp_df)
-    return {"message": "Custom CSV files uploaded and analyzed!", "total_products": len(cat_df)}
+    return {"message": "Custom Excel/CSV files uploaded and analyzed!", "total_products": len(cat_df)}
 
 
 @app.get("/api/dashboard")
