@@ -1,4 +1,3 @@
-# FastAPI Entry Point
 import os
 import io
 import pandas as pd
@@ -20,7 +19,8 @@ app.add_middleware(
 
 
 class ActionRequest(BaseModel):
-    action: str  # 'ACCEPTED' or 'REJECTED'
+    action: str  # 'ACCEPTED', 'REJECTED', or 'PENDING'
+    custom_price: float | None = None
 
 
 def ingest_and_analyze(cat_df: pd.DataFrame, sales_df: pd.DataFrame, comp_df: pd.DataFrame):
@@ -188,16 +188,50 @@ def get_dashboard_data():
 def update_recommendation_action(product_id: str, payload: ActionRequest):
     if payload.action not in ["ACCEPTED", "REJECTED", "PENDING"]:
         raise HTTPException(status_code=400, detail="Invalid action")
+
     conn = get_db_connection()
     cur = conn.cursor()
-    cur.execute(
-        "UPDATE recommendations SET owner_action = %s WHERE product_id = %s RETURNING *;",
-        (payload.action, product_id),
-    )
+
+    if payload.custom_price is not None and payload.action == "ACCEPTED":
+        cur.execute("SELECT cost_price, min_margin_pct FROM products WHERE product_id = %s;", (product_id,))
+        prod = cur.fetchone()
+        if not prod:
+            cur.close()
+            conn.close()
+            raise HTTPException(status_code=404, detail="Product not found")
+
+        cost_price = float(prod["cost_price"])
+        min_margin = float(prod["min_margin_pct"])
+        guardrail_floor = round(cost_price * (1 + min_margin / 100.0), 2)
+
+        if payload.custom_price < guardrail_floor:
+            cur.close()
+            conn.close()
+            raise HTTPException(
+                status_code=400,
+                detail=f"Custom price ₹{payload.custom_price} violates minimum margin guardrail (₹{guardrail_floor}).",
+            )
+
+        new_margin = round(((payload.custom_price - cost_price) / payload.custom_price) * 100, 1)
+        cur.execute(
+            """
+            UPDATE recommendations
+            SET owner_action = %s, recommended_price = %s, expected_margin_pct = %s
+            WHERE product_id = %s RETURNING *;
+            """,
+            (payload.action, payload.custom_price, new_margin, product_id),
+        )
+    else:
+        cur.execute(
+            "UPDATE recommendations SET owner_action = %s WHERE product_id = %s RETURNING *;",
+            (payload.action, product_id),
+        )
+
     updated = cur.fetchone()
     conn.commit()
     cur.close()
     conn.close()
+
     if not updated:
         raise HTTPException(status_code=404, detail="Product recommendation not found")
     return {"message": f"Recommendation marked as {payload.action}", "recommendation": updated}
